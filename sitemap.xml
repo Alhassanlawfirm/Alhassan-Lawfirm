@@ -83,8 +83,19 @@
   </url>
   <url>
     <loc>https://www.alhassanlawfirm.com/pages/consultation.html</loc>
-    <lastmod>2026-07-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alhassanlawfirm.com/pages/consultation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.alhassanlawfirm.com/en/pages/consultation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alhassanlawfirm.com/pages/consultation.html"/>
+    <lastmod>2026-11-11</lastmod>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.alhassanlawfirm.com/en/pages/consultation.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alhassanlawfirm.com/pages/consultation.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.alhassanlawfirm.com/en/pages/consultation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alhassanlawfirm.com/pages/consultation.html"/>
+    <lastmod>2026-11-11</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.alhassanlawfirm.com/pages/contact.html</loc>
