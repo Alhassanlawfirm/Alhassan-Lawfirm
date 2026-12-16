@@ -62,13 +62,18 @@
 .svc-table tr:last-child td{border-bottom:none;}
 .svc-table td:first-child{font-weight:600;color:#705732;white-space:nowrap;}
 .faq-acc{margin-top:10px;}
-.faq-item{background:#fff;border:1px solid #ece2d0;border-radius:10px;margin-bottom:12px;overflow:hidden;}
-.faq-q{width:100%;text-align:start;background:none;border:none;padding:18px 20px;font-size:1.05rem;font-weight:700;color:#705732;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:inherit;}
-.faq-q .sign{color:var(--secondary-color,#B08D57);font-size:1.4rem;line-height:1;flex-shrink:0;transition:transform .25s ease;}
-.faq-item.open .faq-q .sign{transform:rotate(45deg);}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
-.faq-a p{padding:0 20px 18px;margin:0;color:#555;line-height:1.95;}
-.faq-item.open .faq-a{max-height:420px;}
+.faq-item{background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);border-radius:20px;margin-bottom:20px;box-shadow:0 15px 35px rgba(104,77,51,0.1);overflow:hidden;border:1px solid rgba(255,255,255,0.3);transition:all .5s cubic-bezier(0.4,0,0.2,1);}
+.faq-item:hover{transform:translateY(-5px);box-shadow:0 25px 50px rgba(104,77,51,0.15);}
+.faq-question{padding:22px 30px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:14px;transition:all .4s ease;}
+.faq-question h3{font-size:1.15rem;margin:0;color:#2c1810;font-weight:700;line-height:1.5;}
+.faq-question .icon{width:45px;height:45px;min-width:45px;background:linear-gradient(135deg,#A07D5A,#cca987);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .4s cubic-bezier(0.68,-0.55,0.265,1.55);box-shadow:0 15px 35px rgba(104,77,51,0.1);}
+.faq-question .icon i{font-size:16px;color:#fff;}
+.faq-question.active{background:linear-gradient(135deg,#684d33,#cca987);}
+.faq-question.active h3{color:#fff;}
+.faq-question.active .icon{background:rgba(255,255,255,0.2);transform:rotate(180deg);}
+.faq-answer{padding:0 30px;max-height:0;overflow:hidden;transition:all .5s cubic-bezier(0.4,0,0.2,1);background:rgba(255,255,255,0.5);}
+.faq-answer.active{padding:26px 30px;max-height:600px;}
+.faq-answer p{margin:0;color:#4a3728;line-height:1.9;font-size:1rem;}
 .cta-band{background:linear-gradient(135deg,#684d33,#A07D5A,#cca987);color:#fff;text-align:center;border-radius:18px;padding:48px 24px;margin:48px 0 10px;box-shadow:0 10px 25px rgba(0,0,0,.18);}
 .cta-band h2{color:#fff;font-size:1.7rem;margin:0 0 12px;padding:0;}
 .cta-band h2:after{display:none;}
@@ -364,14 +369,38 @@
         <div class="container">
             <h2>Frequently asked questions</h2>
             <div class="faq-acc">
-                <div class="faq-item"><button class="faq-q" type="button">Can one heir block the division?<span class="sign">+</span></button><div class="faq-a"><p>No. A refusal prevents division by agreement, but the other heirs can still ask the court to divide the estate.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">Are debts paid before inheritance is distributed?<span class="sign">+</span></button><div class="faq-a"><p>Yes. By law, debts come before both the will and the division among heirs.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">Can a will cover more than one third of the estate?<span class="sign">+</span></button><div class="faq-a"><p>A will takes effect up to one third. Anything above that depends on the heirs&#x27; approval, and applies only to the shares of those who approve.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">Can a will benefit one of the heirs?<span class="sign">+</span></button><div class="faq-a"><p>Only if the other heirs approve it after the death. If some approve, it takes effect in their shares alone.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">What is takharuj (heir buy-out)?<span class="sign">+</span></button><div class="faq-a"><p>An agreement in which an heir gives up a share in the estate in return for something specified. It must be documented with the competent authority. We advise knowing the estate&#x27;s value before signing.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">What if an heir is a minor?<span class="sign">+</span></button><div class="faq-a"><p>The minor&#x27;s share stands. Special rules protect how it is managed, and we identify the steps required once we have reviewed the case.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">How long does settlement take?<span class="sign">+</span></button><div class="faq-a"><p>It depends on the number of heirs, the type of assets, and whether there are debts or disputes. We outline the stages after reviewing the documents.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">What are the legal fees?<span class="sign">+</span></button><div class="faq-a"><p>They depend on the size of the estate and the scope of work. We set them out in writing before starting.</p></div></div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>Can one heir block the division?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>No. A refusal prevents division by agreement, but the other heirs can still ask the court to divide the estate.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>Are debts paid before inheritance is distributed?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>Yes. By law, debts come before both the will and the division among heirs.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>Can a will cover more than one third of the estate?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>A will takes effect up to one third. Anything above that depends on the heirs&#x27; approval, and applies only to the shares of those who approve.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>Can a will benefit one of the heirs?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>Only if the other heirs approve it after the death. If some approve, it takes effect in their shares alone.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>What is takharuj (heir buy-out)?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>An agreement in which an heir gives up a share in the estate in return for something specified. It must be documented with the competent authority. We advise knowing the estate&#x27;s value before signing.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>What if an heir is a minor?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>The minor&#x27;s share stands. Special rules protect how it is managed, and we identify the steps required once we have reviewed the case.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>How long does settlement take?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>It depends on the number of heirs, the type of assets, and whether there are debts or disputes. We outline the stages after reviewing the documents.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>What are the legal fees?</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>They depend on the size of the estate and the scope of work. We set them out in writing before starting.</p></div>
+            </div>
             </div>
         </div>
     </section>
@@ -416,8 +445,13 @@
     <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
     <script src="../../js/main.js"></script>
     <script>
-      document.querySelectorAll('.faq-q').forEach(function(b){
-        b.addEventListener('click',function(){ this.parentElement.classList.toggle('open'); });
+      document.querySelectorAll('.faq-question').forEach(function(q){
+        q.addEventListener('click',function(){
+          q.classList.toggle('active');
+          var icon=q.querySelector('.icon i');
+          if(icon){icon.classList.toggle('fa-plus');icon.classList.toggle('fa-minus');}
+          if(q.nextElementSibling){q.nextElementSibling.classList.toggle('active');}
+        });
       });
     </script>
 </body>

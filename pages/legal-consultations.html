@@ -62,13 +62,18 @@
 .svc-table tr:last-child td{border-bottom:none;}
 .svc-table td:first-child{font-weight:600;color:#705732;white-space:nowrap;}
 .faq-acc{margin-top:10px;}
-.faq-item{background:#fff;border:1px solid #ece2d0;border-radius:10px;margin-bottom:12px;overflow:hidden;}
-.faq-q{width:100%;text-align:start;background:none;border:none;padding:18px 20px;font-size:1.05rem;font-weight:700;color:#705732;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:inherit;}
-.faq-q .sign{color:var(--secondary-color,#B08D57);font-size:1.4rem;line-height:1;flex-shrink:0;transition:transform .25s ease;}
-.faq-item.open .faq-q .sign{transform:rotate(45deg);}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
-.faq-a p{padding:0 20px 18px;margin:0;color:#555;line-height:1.95;}
-.faq-item.open .faq-a{max-height:420px;}
+.faq-item{background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);border-radius:20px;margin-bottom:20px;box-shadow:0 15px 35px rgba(104,77,51,0.1);overflow:hidden;border:1px solid rgba(255,255,255,0.3);transition:all .5s cubic-bezier(0.4,0,0.2,1);}
+.faq-item:hover{transform:translateY(-5px);box-shadow:0 25px 50px rgba(104,77,51,0.15);}
+.faq-question{padding:22px 30px;display:flex;justify-content:space-between;align-items:center;cursor:pointer;gap:14px;transition:all .4s ease;}
+.faq-question h3{font-size:1.15rem;margin:0;color:#2c1810;font-weight:700;line-height:1.5;}
+.faq-question .icon{width:45px;height:45px;min-width:45px;background:linear-gradient(135deg,#A07D5A,#cca987);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:all .4s cubic-bezier(0.68,-0.55,0.265,1.55);box-shadow:0 15px 35px rgba(104,77,51,0.1);}
+.faq-question .icon i{font-size:16px;color:#fff;}
+.faq-question.active{background:linear-gradient(135deg,#684d33,#cca987);}
+.faq-question.active h3{color:#fff;}
+.faq-question.active .icon{background:rgba(255,255,255,0.2);transform:rotate(180deg);}
+.faq-answer{padding:0 30px;max-height:0;overflow:hidden;transition:all .5s cubic-bezier(0.4,0,0.2,1);background:rgba(255,255,255,0.5);}
+.faq-answer.active{padding:26px 30px;max-height:600px;}
+.faq-answer p{margin:0;color:#4a3728;line-height:1.9;font-size:1rem;}
 .cta-band{background:linear-gradient(135deg,#684d33,#A07D5A,#cca987);color:#fff;text-align:center;border-radius:18px;padding:48px 24px;margin:48px 0 10px;box-shadow:0 10px 25px rgba(0,0,0,.18);}
 .cta-band h2{color:#fff;font-size:1.7rem;margin:0 0 12px;padding:0;}
 .cta-band h2:after{display:none;}
@@ -346,12 +351,30 @@
         <div class="container">
             <h2>أسئلة شائعة</h2>
             <div class="faq-acc">
-                <div class="faq-item"><button class="faq-q" type="button">كم تكلفة الاستشارة القانونية؟<span class="sign">+</span></button><div class="faq-a"><p>تتحدد بحسب نوع الاستشارة ومدى تعقيدها، ونبلغك بها بعد استلام طلبك.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">هل يمكنني الحصول على استشارة وأنا خارج الأحساء؟<span class="sign">+</span></button><div class="faq-a"><p>نعم، بالهاتف أو الاتصال المرئي من أي مكان في المملكة.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">هل معلوماتي سرية؟<span class="sign">+</span></button><div class="faq-a"><p>نعم. المحافظة على معلومات العميل ومستنداته واجب مهني على المحامي، ولا يُستثنى منه إلا ما نصت عليه الأنظمة والقواعد المهنية.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">هل الاستشارة تعني توكيل المكتب في القضية؟<span class="sign">+</span></button><div class="faq-a"><p>لا. الاستشارة خدمة مستقلة. وإن رغبت في أن نتولى القضية اتفقنا على نطاق العمل والأتعاب في عقد منفصل.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">هل تضمنون نتيجة القضية؟<span class="sign">+</span></button><div class="faq-a"><p>لا. لا يجوز للمحامي أن يعد بنتيجة لا يملكها. نقدم لك تقديراً صادقاً لموقفك ونبذل العناية اللازمة.</p></div></div>
-                <div class="faq-item"><button class="faq-q" type="button">ما أوقات الاستشارات؟<span class="sign">+</span></button><div class="faq-a"><p>من الأحد إلى الخميس، وتبدأ المواعيد من 8:00 صباحاً، وآخر موعد الساعة 4:00 مساءً.</p></div></div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>كم تكلفة الاستشارة القانونية؟</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>تتحدد بحسب نوع الاستشارة ومدى تعقيدها، ونبلغك بها بعد استلام طلبك.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>هل يمكنني الحصول على استشارة وأنا خارج الأحساء؟</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>نعم، بالهاتف أو الاتصال المرئي من أي مكان في المملكة.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>هل معلوماتي سرية؟</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>نعم. المحافظة على معلومات العميل ومستنداته واجب مهني على المحامي، ولا يُستثنى منه إلا ما نصت عليه الأنظمة والقواعد المهنية.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>هل الاستشارة تعني توكيل المكتب في القضية؟</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>لا. الاستشارة خدمة مستقلة. وإن رغبت في أن نتولى القضية اتفقنا على نطاق العمل والأتعاب في عقد منفصل.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>هل تضمنون نتيجة القضية؟</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>لا. لا يجوز للمحامي أن يعد بنتيجة لا يملكها. نقدم لك تقديراً صادقاً لموقفك ونبذل العناية اللازمة.</p></div>
+            </div>
+                <div class="faq-item">
+                <div class="faq-question"><h3>ما أوقات الاستشارات؟</h3><div class="icon"><i class="fas fa-plus"></i></div></div>
+                <div class="faq-answer"><p>من الأحد إلى الخميس، وتبدأ المواعيد من 8:00 صباحاً، وآخر موعد الساعة 4:00 مساءً.</p></div>
+            </div>
             </div>
         </div>
     </section>
@@ -398,8 +421,13 @@
     <a href="#" class="back-to-top"><i class="fas fa-arrow-up"></i></a>
     <script src="../js/main.js"></script>
     <script>
-      document.querySelectorAll('.faq-q').forEach(function(b){
-        b.addEventListener('click',function(){ this.parentElement.classList.toggle('open'); });
+      document.querySelectorAll('.faq-question').forEach(function(q){
+        q.addEventListener('click',function(){
+          q.classList.toggle('active');
+          var icon=q.querySelector('.icon i');
+          if(icon){icon.classList.toggle('fa-plus');icon.classList.toggle('fa-minus');}
+          if(q.nextElementSibling){q.nextElementSibling.classList.toggle('active');}
+        });
       });
     </script>
 </body>
