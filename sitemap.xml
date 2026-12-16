@@ -145,4 +145,36 @@
     <lastmod>2026-07-06</lastmod>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://www.alhassanlawfirm.com/pages/estate-settlement.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alhassanlawfirm.com/pages/estate-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.alhassanlawfirm.com/en/pages/estate-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alhassanlawfirm.com/pages/estate-settlement.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.alhassanlawfirm.com/en/pages/estate-settlement.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alhassanlawfirm.com/pages/estate-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.alhassanlawfirm.com/en/pages/estate-settlement.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alhassanlawfirm.com/pages/estate-settlement.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.alhassanlawfirm.com/pages/legal-consultations.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alhassanlawfirm.com/pages/legal-consultations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.alhassanlawfirm.com/en/pages/legal-consultations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alhassanlawfirm.com/pages/legal-consultations.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.alhassanlawfirm.com/en/pages/legal-consultations.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alhassanlawfirm.com/pages/legal-consultations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.alhassanlawfirm.com/en/pages/legal-consultations.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alhassanlawfirm.com/pages/legal-consultations.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
